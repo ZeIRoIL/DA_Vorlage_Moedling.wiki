@@ -14,7 +14,7 @@
 
 - Step 4: In der Datei können nun neue Elemente erstellt werden
 
-Neues Kapitel erstellen
+## Neues Kapitel erstellen
 
 ![image3](https://user-images.githubusercontent.com/57618841/154043645-21c86ee3-f650-4b10-8dd4-6de352d498a8.png)
 
