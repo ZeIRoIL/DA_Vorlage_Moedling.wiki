@@ -26,7 +26,7 @@ _Abbildung 1: Neues Kapitel_
 
 _Abbildung 2: Ergebnis_
 
-Neues Bild einbinden
+## Neues Bild einbinden
 
 - Das zu verwendende Bild muss unter „/Images&quot; abgespeichert werden.
 
@@ -40,7 +40,7 @@ _Abbildung 3: Bilder werden mit ‚figure&#39; eingebunden_
 
 _Abbildung 4: Ergebnis_
 
-Tabelle erstellen
+## Tabelle erstellen
 
 - Für Tabellen gibt es noch weitere Optionen und Möglichkeiten
 
@@ -54,7 +54,7 @@ _Abbildung 5 Tabellen werden mit ‚tabular&#39; gemacht_
 
 _Abbildung 6: Ergebnis_
 
-Abkürzungen erstellen
+## Abkürzungen erstellen
 
 ![image9](https://user-images.githubusercontent.com/57618841/154043780-8d7d9626-9a36-4e0f-b6b8-9972af1d3baf.png)
 
@@ -66,7 +66,7 @@ _Abbildung 7: ‚Acronym&#39; kennzeichnet einen Abschnitt für Abkürzungen:_
 
 _Abbildung 8: Ergebnis_
 
-Literaturverzeichnis
+## Literaturverzeichnis
 
 ![image11](https://user-images.githubusercontent.com/57618841/154043821-7ae95fcc-4749-4b13-a99e-dbdbd16e066d.png)
 
