@@ -3,11 +3,11 @@
 - Step 1: Download der Default Diplomarbeitsvorlage
 - Step 2: Gehe in den Ordner, in dem sich alle LaTex Files befinden. Damit eine weitere Seite hinzugefügt wird, muss in dem Ordner „Textparts&quot; ein neues Dokument erstellt werden (in diesem Beispiel „Neu.tex&quot;).
 
-![](RackMultipart20220215-4-1sz77i6_html_97b23d50622bb50d.png) ![](RackMultipart20220215-4-1sz77i6_html_b3cfbdbdaddca60e.png)
+![image1](https://user-images.githubusercontent.com/57618841/154043506-e717c75b-7a68-45ec-bafd-fadfe2b9cdc4.png)
 
 - Step 3: Im TexStudio muss unter „diplomarbeit.tex&quot; an einer beliebigen Stelle die Datei eingebunden werden.
 
-![image1](https://user-images.githubusercontent.com/57618841/154043506-e717c75b-7a68-45ec-bafd-fadfe2b9cdc4.png)
+
 ![image2](https://user-images.githubusercontent.com/57618841/154043561-73b0dbb9-bffe-4894-ab1f-9f45daa8163c.png)
 
 
