@@ -70,11 +70,13 @@ Literaturverzeichnis
 
 ![image11](https://user-images.githubusercontent.com/57618841/154043821-7ae95fcc-4749-4b13-a99e-dbdbd16e066d.png)
 
-
+![image12](https://user-images.githubusercontent.com/57618841/154043852-a0c00d36-b927-4910-9def-675e368c6110.png)
 _Abbildung 9: Mit &#39;Literatur&#39; beginnt ein Literaturverzeichniss:_
 
-![image12](https://user-images.githubusercontent.com/57618841/154043852-a0c00d36-b927-4910-9def-675e368c6110.png)
+
 
 
 _Abbildung 10: Ergebnis_
+![image13](https://user-images.githubusercontent.com/57618841/154044158-dd2f80a1-0e09-4ecd-b563-1e7e5732c642.png)
+![image14](https://user-images.githubusercontent.com/57618841/154044179-e4d389f7-44a5-4610-96b6-ab2ea89831e9.png)
 
