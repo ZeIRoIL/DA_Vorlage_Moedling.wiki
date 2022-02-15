@@ -63,12 +63,12 @@ _Abbildung 7: ‚Acronym&#39; kennzeichnet einen Abschnitt für Abkürzungen:_
 
 ![image10](https://user-images.githubusercontent.com/57618841/154043808-e8f0c874-28b2-4032-b367-6a1e4681c645.png)
 
-
+![image11](https://user-images.githubusercontent.com/57618841/154043821-7ae95fcc-4749-4b13-a99e-dbdbd16e066d.png)
 _Abbildung 8: Ergebnis_
 
 ## Literaturverzeichnis
 
-![image11](https://user-images.githubusercontent.com/57618841/154043821-7ae95fcc-4749-4b13-a99e-dbdbd16e066d.png)
+
 
 ![image12](https://user-images.githubusercontent.com/57618841/154043852-a0c00d36-b927-4910-9def-675e368c6110.png)
 _Abbildung 9: Mit &#39;Literatur&#39; beginnt ein Literaturverzeichniss:_
