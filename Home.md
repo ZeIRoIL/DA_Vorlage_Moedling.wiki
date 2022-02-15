@@ -7,7 +7,8 @@
 
 - Step 3: Im TexStudio muss unter „diplomarbeit.tex&quot; an einer beliebigen Stelle die Datei eingebunden werden.
 
-![](RackMultipart20220215-4-1sz77i6_html_7ef757ccf209a32b.png)
+![image1](https://user-images.githubusercontent.com/57618841/154043506-e717c75b-7a68-45ec-bafd-fadfe2b9cdc4.png)
+
 
 - Step 4: In der Datei können nun neue Elemente erstellt werden
 
@@ -64,3 +65,4 @@ _Abbildung 9: Mit &#39;Literatur&#39; beginnt ein Literaturverzeichniss:_
 ![Shape3](RackMultipart20220215-4-1sz77i6_html_cb97e21e3d18cdf6.gif) ![Grafik 18](RackMultipart20220215-4-1sz77i6_html_3d2bfe3a4d77ce73.gif)
 
 _Abbildung 10: Ergebnis_
+
