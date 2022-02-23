@@ -88,7 +88,9 @@ _Abbildung 10: Ergebnis_
 
 
 ![3f578fa2-5763-48a4-ba07-34d756f3c157](https://user-images.githubusercontent.com/57618841/155281322-31627fb2-e352-497b-9e84-e43d524ae752.jpg)
+
 _Abbildung 10: Etdipa.sty File
 
 ![150f61df-e3f7-4458-92bd-fb8cd70eb889](https://user-images.githubusercontent.com/57618841/155281363-e347f577-c5bf-4d34-be36-e2306efefe28.jpg)
+
 _Abbildung 10: Ergebnis in der Textvorschau
