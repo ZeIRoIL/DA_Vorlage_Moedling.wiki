@@ -80,3 +80,11 @@ _Abbildung 10: Ergebnis_
 ![image13](https://user-images.githubusercontent.com/57618841/154044158-dd2f80a1-0e09-4ecd-b563-1e7e5732c642.png)
 ![image14](https://user-images.githubusercontent.com/57618841/154044179-e4d389f7-44a5-4610-96b6-ab2ea89831e9.png)
 
+## Eidesstattliche Erklärung Breite verändern.
+
+- Im etdipa.sty file kann man das grundlegende Layout anpassen in diesem fall wird die breite des Texts auf 96% der Seite angepasst(Margins links und rechts nicht inkludiert)
+
+![262f0a9f-10a3-4a60-9fb1-df6704900122](https://user-images.githubusercontent.com/57618841/155280760-5c227710-25cd-4c52-83b6-18efcbc1bde4.jpg)
+
+
+
