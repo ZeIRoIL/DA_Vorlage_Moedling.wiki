@@ -84,7 +84,8 @@ _Abbildung 10: Ergebnis_
 
 - Im etdipa.sty file kann man das grundlegende Layout anpassen in diesem fall wird die breite des Texts auf 96% der Seite angepasst(Margins links und rechts nicht inkludiert)
 
-![262f0a9f-10a3-4a60-9fb1-df6704900122](https://user-images.githubusercontent.com/57618841/155280760-5c227710-25cd-4c52-83b6-18efcbc1bde4.jpg)
 
 
+
+![3f578fa2-5763-48a4-ba07-34d756f3c157](https://user-images.githubusercontent.com/57618841/155281322-31627fb2-e352-497b-9e84-e43d524ae752.jpg)
 
